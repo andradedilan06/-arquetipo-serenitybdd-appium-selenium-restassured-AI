@@ -28,3 +28,4 @@ stages:
     agentPool: $(AGENT_POOL)
     sonarProjectKey: $(SONAR_PROJECT_KEY)
     sonarOrganization: $(SONAR_ORGANIZATION)
+    
