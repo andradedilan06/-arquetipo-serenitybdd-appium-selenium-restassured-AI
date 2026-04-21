@@ -34,3 +34,5 @@ stages:
     sshServiceConnection: $(SSH_SERVICE_CONNECTION)
     reportsBasePath: $(REPORTS_BASE_PATH)
     reportsEnvironment: $(REPORTS_ENVIRONMENT)
+
+    
