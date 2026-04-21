@@ -20,8 +20,14 @@ variables:
   - group: serenity-framework-secrets
   - name: AGENT_POOL
     value: POOL-ADO-SELFHOSTED
+  - name: SSH_SERVICE_CONNECTION
+    value: SC-VM-APP-SERVER-SSH
+  - name: REPORTS_BASE_PATH
+    value: /opt/tcs-reports/serenitybdd
 
 stages:
 - template: serenity/init.yml@commonTemplates
   parameters:
     agentPool: $(AGENT_POOL)
+    sshServiceConnection: $(SSH_SERVICE_CONNECTION)
+    reportsBasePath: $(REPORTS_BASE_PATH)
