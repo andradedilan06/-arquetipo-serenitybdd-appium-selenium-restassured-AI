@@ -24,6 +24,8 @@ variables:
     value: SC-VM-APP-SERVER-SSH
   - name: REPORTS_BASE_PATH
     value: /opt/tcs-reports/serenitybdd
+  - name: REPORTS_ENVIRONMENT
+    value: PROD-REPORTS
 
 stages:
 - template: serenity/init.yml@commonTemplates
@@ -31,3 +33,4 @@ stages:
     agentPool: $(AGENT_POOL)
     sshServiceConnection: $(SSH_SERVICE_CONNECTION)
     reportsBasePath: $(REPORTS_BASE_PATH)
+    reportsEnvironment: $(REPORTS_ENVIRONMENT)
