@@ -1,0 +1,155 @@
+
+?tasks.ai.SmartValidate#generarFallbackXPath()Ljava/lang/String;3
+)src\main\java\tasks\ai\SmartValidate.java[ [('"5*ä
+2`  `(3{
+y
+`  `(3
+%7java.lang.String"__id*O
+
+__unknown_file (3*1
+tasks.ai.SmartValidate"
+descripcionElementof
+d
+`> `(H	
+%8int"__calculate*
+`E `(F
++*
+`> `(D
+
+inicioint*
+`G `(H2ïì
+`  `(N
+%9java.lang.String"0java.lang.String#substring(II)Ljava/lang/String;*4
+
+__unknown_file (
+
+%7java.lang.String*'
+
+__unknown_file (
+	
+%8int*(
+
+__unknown_file (
+
+
+finint2substring(II)h
+f
+` `(O
+
+textoBotonjava.lang.String"__id*4
+
+__unknown_file (
+
+%9java.lang.String€
+~
+a a(3
+%10java.lang.String"__concat*!
+a a(&
+//button[text()='*,
+a) a(3 
+
+
+textoBotonjava.lang.Stringj
+h
+a a(:
+%11java.lang.String"__concat*%
+a a(3
+
+%10java.lang.String*
+a6 a(:
+']"%
+a a(;
+
+%11java.lang.String*ˆ
+3_) _(/q
+o
+_) _(6
+%6boolean"	__compare*
+_0 _(2
+!=*
+_) _(/
+
+inicioint*
+_3 _(6
+
+
+finint*
+2
+1*}
+4_ _(f
+d
+_ _(%
+%5boolean"	__compare*
+_  _("
+!=*
+_ _(
+
+
+finint*
+_# _(%2*
+3
+1*—
+5\ \(({
+y
+\ \((
+%0java.lang.String"__id*O
+
+__unknown_file (3*1
+tasks.ai.SmartValidate"
+descripcionElemento½º
+\ \(5	
+%1int"-java.lang.String#indexOf(Ljava/lang/String;)I*4
+
+__unknown_file (
+
+%0java.lang.String*!
+
+__unknown_file (
+'2indexOf(Ljava/lang/String;)J
+H
+\ \(6
+inicioint"__id*'
+
+__unknown_file (
+	
+%1int{
+y
+] ](%
+%2java.lang.String"__id*O
+
+__unknown_file (3*1
+tasks.ai.SmartValidate"
+descripcionElementoÅÂ
+] ](6	
+%3int"1java.lang.String#lastIndexOf(Ljava/lang/String;)I*4
+
+__unknown_file (
+
+%2java.lang.String*!
+
+__unknown_file (
+'2lastIndexOf(Ljava/lang/String;)G
+E
+] ](7
+
+finint"__id*'
+
+__unknown_file (
+	
+%3inti
+g
+_ _(
+%4boolean"	__compare*
+_ _(
+!=*
+_ _(
+
+inicioint*
+_ _(2*
+4
+1*'
+1e e("
+e e(
+
+//buttonB
+tasks.ai.SmartValidate

@@ -1,0 +1,248 @@
+
+1.0EDilanAndrade007_-arquetipo-serenitybdd-appium-selenium-restassured-AIJavaFrontend"1776801739666*java2.B˜
+8
+3src/main/java/tasks/sourcedemo/FinalizarCompra.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+tasks.sourcedemo7
+%
+ tasks.sourcedemo.FinalizarCompra9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(11:1)-(33:2)14
+
+simple-name15
+
+FinalizarCompra16
+"
+Recovered#typeBindingLTask;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+W
+Qtasks.sourcedemo.FinalizarCompra#exitosamente()Ltasks/sourcedemo/FinalizarCompra;23
+
+method24
+
+(13:5)-(15:6)25
+
+exitosamente26
+
+returns27
+:
+4tasks.sourcedemo.FinalizarCompra#performAs(LActor;)V29
+
+(17:5)-(32:6)30
+
+	performAs31
+
+T33
+
+	has param34
+
+
+Step36
+
+annotated by37
+"
+Recovered#typeBindingLStep;039
+
+Actor41
+
+is type42
+
+tasks.ai.SmartClick44
+
+
+references45
+E
+?tasks.ai.SmartClick#on(Ljava/lang/String;)Ltasks/ai/SmartClick;47
+
+calls48
++
+%userinterfaces.saucedemo.InterfacesUI50
+
+Target52
+=
+7userinterfaces.saucedemo.InterfacesUI.LBL_MENSAJE_EXITO54
+9
+3userinterfaces.saucedemo.InterfacesUI.BTN_BACK_HOME56J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÃ
+
+53
+535419
+
+17
+171819
+
+43
+434419
+
+46
+464719
+
+38
+383919
+
+35
+353619
+M
+28G
+282924 *
+1# (,28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+31
+
+49
+495019
+M
+22G
+222324 *
+1# (/28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+51
+515219
+
+32
+323319
+
+40
+404119
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+55
+555619rè
+
+81720*
+1) (-
+
+81721*
+1) (-
+
+22827*
+1 ("
+
+22821*
+1 ("
+
+22821*
+1# (2
+
+283234*
+1- (.
+
+283537*
+1 (B
+
+283821*
+1 (
+
+
+284034*
+1 (
+
+283221*
+1 (
+
+284021*
+1 (
+
+283242*
+1/ (4
+
+283221*
+1- (.
+
+284327*
+1 ('
+
+284345*
+1 ('
+
+284648*
+1% ('
+
+284321*
+1 ($
+
+284921*
+1 ()
+
+285121*
+1* (;
+
+285345*
+1* (;
+
+284921*
+1 ()
+
+285121*
+1* (7
+
+285545*
+1* (7

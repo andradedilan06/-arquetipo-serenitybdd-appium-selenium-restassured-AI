@@ -1,0 +1,20 @@
+
+Auserinterfaces.web.ProductosUI#obtenerProductos()Ljava/util/List;;
+1src\main\java\userinterfaces\web\ProductosUI.java (("1*Ã
+1 ( o
+m
+ ( 
+%0"__id*U
+
+__unknown_file (9*7 
+userinterfaces.web.ProductosUI"
+productosVisibles®
+«
+ (, 
+%1java.util.stream.Collector"@java.util.stream.Collectors#toList()Ljava/util/stream/Collector;*;
+
+__unknown_file ("
+java.util.stream.Collectors"
+ (.
+""B" 
+userinterfaces.web.ProductosUIH

@@ -1,0 +1,408 @@
+
+1.0EDilanAndrade007_-arquetipo-serenitybdd-appium-selenium-restassured-AIJavaFrontend"1776801741889*java2.Bý
+D
+?src/test/java/poc/stepdefinitios/saurcedemoStepDefinitions.java2
+	
+type3
+	
+TEST4
+
+package6
+
+poc.stepdefinitios7
+1
+,poc.stepdefinitios.saurcedemoStepDefinitions9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(22:1)-(122:2)14
+
+simple-name15
+
+saurcedemoStepDefinitions16
+A
+;poc.stepdefinitios.saurcedemoStepDefinitions#setTheStage()V18
+
+method19
+
+(24:5)-(27:6)20
+
+setTheStage21
+
+Before23
+
+unknown24
+
+annotated by25
+$
+Recovered#typeBindingLBefore;027
+
+
+uses28
+P
+Jpoc.stepdefinitios.saurcedemoStepDefinitions#navegaEIniciaSesion(LActor;)V30
+
+(37:5)-(44:6)31
+
+navegaEIniciaSesion32
+#
+Recovered#typeBindingLActor;034
+
+	has param35
+
+
+Dado37
+"
+Recovered#typeBindingLDado;039
+
+is type40
+S
+Mpoc.stepdefinitios.saurcedemoStepDefinitions#seleccionaProductosAleatorios()V42
+
+(46:5)-(51:6)43
+#
+seleccionaProductosAleatorios44
+
+Cuando46
+$
+Recovered#typeBindingLCuando;048
+d
+^poc.stepdefinitios.saurcedemoStepDefinitions#validarBotonesCambiaronConIA(Ljava/lang/String;)V50
+
+(56:5)-(66:6)51
+"
+validarBotonesCambiaronConIA52
+
+Entonces54
+&
+ Recovered#typeBindingLEntonces;056
+L
+Fpoc.stepdefinitios.saurcedemoStepDefinitions#validarContadorCarrito()V58
+
+(68:5)-(84:6)59
+
+validarContadorCarrito60
+
+Y62
+
+Recovered#typeBindingLY;064
+[
+Upoc.stepdefinitios.saurcedemoStepDefinitions#usuarioConProductosEnElCarrito(LActor;)V66
+
+(91:5)-(100:6)67
+$
+usuarioConProductosEnElCarrito68
+H
+Bpoc.stepdefinitios.saurcedemoStepDefinitions#completaElCheckout()V70
+
+(102:5)-(107:6)71
+
+completaElCheckout72
+M
+Gpoc.stepdefinitios.saurcedemoStepDefinitions#verificaResumenDeCompra()V74
+
+(109:5)-(114:6)75
+
+verificaResumenDeCompra76
+S
+Mpoc.stepdefinitios.saurcedemoStepDefinitions#validarMensajeDeCompraExitosa()V78
+
+(116:5)-(121:6)79
+#
+validarMensajeDeCompraExitosa80J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jì
+
+22
+222324
+M
+29G
+293019 *
+1& &($28:5B$
+
+
+11
+12
+
+
+13
+31
+
+
+15
+32
+M
+69G
+697019 *
+1g g(#28:5B$
+
+
+11
+12
+
+
+13
+71
+
+
+15
+72
+
+53
+535424
+
+36
+363724
+
+47
+474824
+M
+73G
+737419 *
+1n n((28:5B$
+
+
+11
+12
+
+
+13
+75
+
+
+15
+76
+M
+41G
+414219 *
+1/ /(.28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+M
+57G
+575819 *
+1E E('28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60
+
+63
+636424
+M
+65G
+656619 *
+1\ \(/28:5B$
+
+
+11
+12
+
+
+13
+67
+
+
+15
+68
+M
+49G
+495019 *
+19 9(-28:5B$
+
+
+11
+12
+
+
+13
+51
+
+
+15
+52
+G
+8B
+8910 *
+1 (':5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+26
+262724
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+
+45
+454624
+
+55
+555624
+
+61
+616224
+M
+77G
+777819 *
+1u u(.28:5B$
+
+
+11
+12
+
+
+13
+79
+
+
+15
+80
+
+38
+383924
+
+33
+333424rô
+
+172225*
+1 (
+
+172628*
+1 (
+
+293335*
+1&% &(*
+
+293625*
+1% %(\
+
+293828*
+1% %(
+
+
+293340*
+1&+ &(0
+
+293328*
+1&% &(*
+
+414525*
+1. .(V
+
+414728*
+1. .(
+
+495325*
+18 8(P
+
+495528*
+18 8(
+
+493340*
+1: :(
+
+493328*
+1:	 :(
+
+576125*
+1D D(M
+
+576328*
+1D D(
+
+573340*
+1F F(
+
+573328*
+1F	 F(
+
+653335*
+1\0 \(5
+
+653625*
+1[ [(^
+
+653828*
+1[ [(
+
+
+653340*
+1\6 \(;
+
+653328*
+1\0 \(5
+
+694525*
+1f f(U
+
+694728*
+1f f(
+
+736125*
+1m m(I
+
+736328*
+1m m(
+
+775325*
+1t t(F
+
+775528*
+1t t(

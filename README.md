@@ -88,7 +88,12 @@ Para ejecutar manualmente apuntando a diferentes entornos:
 # Ejecución Mobile iOS
 ./gradlew clean test "-Denvironment=ios"
 ```
-
+```bash
+# Compilar clases (sin correr tests):
+.\gradlew clean testClasses
+# Ejecutar el escaneo:
+sonar-scanner
+```
 ---
 
 ## 📂 Estructura del Proyecto

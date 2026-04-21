@@ -1,0 +1,41 @@
+
+-utils.web.GeneradorAleatorio#numeroEntre(II)I9
+/src\main\java\utils\web\GeneradorAleatorio.java (!"1*í
+1 ( Ý
+Ú
+ (*,
+%0&java.util.concurrent.ThreadLocalRandom"Xjava.util.concurrent.ThreadLocalRandom#current()Ljava/util/concurrent/ThreadLocalRandom;*F
+
+__unknown_file (*"(
+&java.util.concurrent.ThreadLocalRandomf
+d
+; (E	
+%1int"__calculate*
+B (C
++*
+; (A
+
+maximoint*
+D (E2üù
+ (F	
+%2int"3java.util.concurrent.ThreadLocalRandom#nextInt(II)I*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ThreadLocalRandom*+
+
+__unknown_file (
+
+minimoint*'
+
+__unknown_file (
+	
+%1int2nextInt(II)"
+ (G
+	
+%2int:
+" (-
+minimoint:
+. (8
+maximointB "
+utils.web.GeneradorAleatorioHX

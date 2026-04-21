@@ -1,0 +1,163 @@
+
+1.0EDilanAndrade007_-arquetipo-serenitybdd-appium-selenium-restassured-AIJavaFrontend"1776801740157*java2.B 
+8
+3src/main/java/tasks/sourcedemo/ValidarInterfaz.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+tasks.sourcedemo7
+%
+ tasks.sourcedemo.ValidarInterfaz9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(12:1)-(47:2)14
+
+simple-name15
+
+ValidarInterfaz16
+"
+Recovered#typeBindingLTask;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+X
+Rtasks.sourcedemo.ValidarInterfaz#delInventario()Ltasks/sourcedemo/ValidarInterfaz;23
+
+method24
+
+(14:5)-(16:6)25
+
+delInventario26
+
+returns27
+:
+4tasks.sourcedemo.ValidarInterfaz#performAs(LActor;)V29
+
+(18:5)-(46:6)30
+
+	performAs31
+
+T33
+
+	has param34
+
+Actor36
+
+is type37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j£
+
+17
+171819
+M
+22G
+222324 *
+1# (028:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+32
+323319
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+35
+353619
+M
+28G
+282924 *
+1# (,28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+31r¤
+
+81720*
+1) (-
+
+81721*
+1) (-
+
+22827*
+1 ("
+
+22821*
+1 ("
+
+22821*
+1# (2
+
+283234*
+1- (.
+
+283534*
+1 (
+
+283221*
+1 (
+
+283521*
+1 (
+
+283237*
+1/ (4
+
+283221*
+1- (.
