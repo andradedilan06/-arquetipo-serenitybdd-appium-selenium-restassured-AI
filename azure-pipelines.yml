@@ -1,0 +1,30 @@
+trigger:
+  branches:
+    include:
+      - main
+      - feature/*
+
+pr:
+  branches:
+    include:
+      - main
+
+resources:
+  repositories:
+    - repository: commonTemplates
+      type: git
+      name: common-pipeline-templates-proyecto
+      ref: refs/heads/main
+
+variables:
+  - group: serenity-framework-config
+  - group: serenity-framework-secrets
+  - name: AGENT_POOL
+    value: POOL-ADO-SELFHOSTED
+
+stages:
+- template: serenity/init.yml@commonTemplates
+  parameters:
+    agentPool: $(AGENT_POOL)
+    sonarProjectKey: $(SONAR_PROJECT_KEY)
+    sonarOrganization: $(SONAR_ORGANIZATION)
