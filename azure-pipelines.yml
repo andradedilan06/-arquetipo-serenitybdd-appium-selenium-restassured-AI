@@ -4,11 +4,6 @@ trigger:
       - main
       - feature/*
 
-pr:
-  branches:
-    include:
-      - main
-
 resources:
   repositories:
     - repository: commonTemplates
@@ -34,5 +29,3 @@ stages:
     sshServiceConnection: $(SSH_SERVICE_CONNECTION)
     reportsBasePath: $(REPORTS_BASE_PATH)
     reportsEnvironment: $(REPORTS_ENVIRONMENT)
-
-    
