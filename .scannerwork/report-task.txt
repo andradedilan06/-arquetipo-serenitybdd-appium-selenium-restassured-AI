@@ -1,7 +1,7 @@
 organization=infraestructura007
 projectKey=DilanAndrade007_-arquetipo-serenitybdd-appium-selenium-restassured-AI
 serverUrl=https://sonarcloud.io
-serverVersion=8.0.0.85848
+serverVersion=8.0.0.85953
 dashboardUrl=https://sonarcloud.io/dashboard?id=DilanAndrade007_-arquetipo-serenitybdd-appium-selenium-restassured-AI
-ceTaskId=AZ2xozdBtAGinEy93Q6H
-ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZ2xozdBtAGinEy93Q6H
+ceTaskId=AZ21stg5R83mzWPVPa-2
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZ21stg5R83mzWPVPa-2
